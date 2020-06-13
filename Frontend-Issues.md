@@ -1,5 +1,3 @@
-# Frontend Issues
-
 Zulip's frontend is mainly implemented in JavaScript, TypeScript, HMTL (powered by Jinja2 and Handlebars) and it also uses the front-end web server nginx, which serves all the Zulip traffic.
 
 Concerning the frontend part of Zulip, we have contributed to two minor issues: 

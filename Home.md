@@ -7,5 +7,5 @@ More information about Zulip can be found [here](https://zulipchat.com/why-zulip
 As new contributors in OSS generally, and in Zulip specifically, we have noted down some highlights from our experience!
 
 Below are listed the contributions that we have made so far:
-- minor frontend issues
+- [minor frontend issues](https://github.com/MariaGkoulta/zulip/wiki/Frontend-Issues)
 - new feature

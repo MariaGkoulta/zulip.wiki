@@ -9,5 +9,5 @@ Contributors:
 * [Katerina Perikou](https://github.com/kPerikou)
 
 Tutors:
-*
-*
+* [Diomidis Spinellis](https://github.com/dspinellis)
+* [Antonios Gkortzis](https://github.com/AntonisGkortzis)

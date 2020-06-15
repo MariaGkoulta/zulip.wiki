@@ -8,4 +8,4 @@ As new contributors in OSS generally, and in Zulip specifically, we have noted d
 
 Below are listed the contributions that we have made so far:
 - [minor frontend issues](https://github.com/MariaGkoulta/zulip/wiki/Frontend-Issues)
-- new feature
+- [new feature](https://github.com/MariaGkoulta/zulip/wiki/New-Feature)

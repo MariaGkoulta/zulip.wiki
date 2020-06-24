@@ -2,7 +2,7 @@ The motive to start working on this project was given by attending the course [S
 
 By working on Zulip, we had the chance to familiarize ourselves with Open Source Software, as we were completelly new to it. Zulip's great community, and especially the main contributors, were really helpful during our engagement in this project. 
 
-Below are listed the contributors of this repository as well as the tutors of the course, who supported us throughout our effort and thus, we are really thankful and gratefull to them.
+Below are listed the contributors of this repository as well as the tutors of the course, who supported us throughout our effort and thus, we are really thankful and grateful to them.
 
 Contributors:
 * [Maria Gkoulta](https://github.com/MariaGkoulta)
